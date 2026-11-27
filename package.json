@@ -11,7 +11,8 @@
     "test": "vitest run --passWithNoTests",
     "test:watch": "vitest",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "testar-llm": "node --env-file=.env --import tsx scripts/testar-llm.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

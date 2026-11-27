@@ -13,7 +13,8 @@ type Resposta = { stop_reason: string | null; content: Array<{ type: string; tex
 
 /** SDK falso: registra a requisição e devolve a resposta programada. Sem rede. */
 function sdkFalso(resposta: Resposta | Error) {
-  const create = vi.fn((_params: unknown, _opcoes?: unknown) =>
+  const create = vi.fn();
+  create.mockImplementation(() =>
     resposta instanceof Error ? Promise.reject(resposta) : Promise.resolve(resposta),
   );
   const sdk = { messages: { create } } as unknown as SdkAnthropic;
