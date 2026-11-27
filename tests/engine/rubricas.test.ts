@@ -49,6 +49,17 @@ describe('carregarRubricas (validação)', () => {
     expect(() => carregarRubricas(r, grafo)).toThrow(/C9/);
   });
 
+  it('rejeita critério herdado de conceito que não é pré-requisito (nem indireto)', () => {
+    // C9 não é pré-requisito de C4
+    const r = [{ conceito: 'C4', criterios: [criterio(1, 'C9'), criterio(2), criterio(3)] }];
+    expect(() => carregarRubricas(r, grafo)).toThrow(/C9/);
+  });
+
+  it('aceita critério herdado de pré-requisito indireto (C2 é pré-requisito de C9 via C4)', () => {
+    const r = [{ conceito: 'C9', criterios: [criterio(1, 'C2'), criterio(2), criterio(3)] }];
+    expect(() => carregarRubricas(r, grafo)).not.toThrow();
+  });
+
   it('rejeita conteúdo fora do formato', () => {
     expect(() => carregarRubricas({}, grafo)).toThrow();
     expect(() => carregarRubricas([{ conceito: 'C4' }], grafo)).toThrow();
