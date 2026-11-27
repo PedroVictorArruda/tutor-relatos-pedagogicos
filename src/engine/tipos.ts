@@ -29,6 +29,17 @@ export interface Rubrica {
   criterios: Criterio[];
 }
 
+/** Caso fictício de data/casos.json. */
+export interface Caso {
+  id: string;
+  conceito: string;
+  cenario: string;
+  pergunta: string;
+  dica_1: string;
+  dica_2: string;
+  relato_modelo: string;
+}
+
 export type StatusConceito = 'iniciante' | 'em_progresso' | 'dominado';
 
 export type Classificacao = 'correto' | 'parcial' | 'incorreto';
