@@ -1,0 +1,16 @@
+{
+  "conceitos": [
+    { "id": "C1",  "nome": "Finalidade do registro pedagógico (quem lê e para quê)", "nivel": 0, "prerequisitos": [], "objetivo": null },
+    { "id": "C2",  "nome": "Fato e interpretação (observar x julgar)", "nivel": 0, "prerequisitos": [], "objetivo": null },
+    { "id": "C3",  "nome": "Descrever uma cena (quem, onde, quando, o que aconteceu)", "nivel": 1, "prerequisitos": ["C2"], "objetivo": null },
+    { "id": "C7",  "nome": "Ética e sigilo no registro", "nivel": 1, "prerequisitos": ["C1"], "objetivo": null },
+    { "id": "C4",  "nome": "Linguagem sem rótulos", "nivel": 2, "prerequisitos": ["C2", "C3"], "objetivo": 1 },
+    { "id": "C5",  "nome": "Registro literal de falas e ações", "nivel": 2, "prerequisitos": ["C3"], "objetivo": null },
+    { "id": "C6",  "nome": "Contexto: o que aconteceu antes e depois", "nivel": 2, "prerequisitos": ["C3"], "objetivo": null },
+    { "id": "C8",  "nome": "Evidência para sustentar uma afirmação", "nivel": 3, "prerequisitos": ["C2", "C5"], "objetivo": null },
+    { "id": "C9",  "nome": "Registro de conflito entre crianças", "nivel": 3, "prerequisitos": ["C4", "C5", "C6"], "objetivo": 2 },
+    { "id": "C10", "nome": "Relação da observação com o desenvolvimento e a aprendizagem", "nivel": 4, "prerequisitos": ["C1", "C8"], "objetivo": null },
+    { "id": "C11", "nome": "Síntese de um período a partir de vários relatos", "nivel": 4, "prerequisitos": ["C6", "C8"], "objetivo": null },
+    { "id": "C12", "nome": "Escrever para a família", "nivel": 5, "prerequisitos": ["C7", "C10", "C11"], "objetivo": 3 }
+  ]
+}

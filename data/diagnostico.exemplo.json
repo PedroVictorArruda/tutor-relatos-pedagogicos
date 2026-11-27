@@ -1,0 +1,14 @@
+[
+  {
+    "id": "D1",
+    "conceito": "C2",
+    "pergunta": "Qual das frases abaixo descreve em vez de julgar?",
+    "alternativas": [
+      "Pedro é preguiçoso.",
+      "Pedro ficou 10 minutos sentado sem pegar o lápis durante a atividade.",
+      "Pedro não gosta de estudar.",
+      "Pedro é desinteressado."
+    ],
+    "correta": 1
+  }
+]

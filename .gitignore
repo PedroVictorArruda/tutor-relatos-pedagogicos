@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.vite/
+
+# chaves e configuração local: nunca commitar
+.env
+.env.*
+!.env.example
+
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+*.log
