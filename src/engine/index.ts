@@ -14,3 +14,5 @@ export {
 export { aplicarDiagnostico } from './nota';
 export { carregarRubricas, classificarRelato, rubricaDoConceito } from './rubricas';
 export { aplicarRelato, iniciarCaso, pedirDica } from './caso';
+export { carregarCasos, proximoCaso } from './casos';
+export { carregarDiagnostico, corrigirDiagnostico } from './diagnostico';

@@ -2,6 +2,8 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
   aplicarRelato,
+  carregarCasos,
+  carregarDiagnostico,
   carregarGrafo,
   carregarRubricas,
   iniciarCaso,
@@ -20,6 +22,10 @@ function lerJson(caminhoRelativo: string): unknown {
 // (C4 e C9), para não depender do conteúdo que ainda está sendo escrito.
 export const grafo = carregarGrafo(lerJson('../data/grafo.json'));
 export const rubricas = carregarRubricas(lerJson('./fixtures/rubricas.json'), grafo);
+export const casos = carregarCasos(lerJson('./fixtures/casos.json'), grafo, rubricas);
+export const diagnostico = carregarDiagnostico(lerJson('./fixtures/diagnostico.json'), grafo);
+
+export { lerJson };
 
 export function todosOsCriterios(conceito: string): number[] {
   return rubricaDoConceito(rubricas, conceito).criterios.map((c) => c.id);

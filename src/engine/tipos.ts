@@ -40,6 +40,23 @@ export interface Caso {
   relato_modelo: string;
 }
 
+/** Questão de múltipla escolha de data/diagnostico.json. */
+export interface Questao {
+  id: string;
+  conceito: string;
+  pergunta: string;
+  /** Sempre 4 alternativas. */
+  alternativas: string[];
+  /** Índice (0 a 3) da alternativa correta. */
+  correta: number;
+}
+
+/** Resposta de quem faz o diagnóstico: a alternativa escolhida (0 a 3) em uma questão. */
+export interface RespostaQuestao {
+  questao: string;
+  escolha: number;
+}
+
 export type StatusConceito = 'iniciante' | 'em_progresso' | 'dominado';
 
 export type Classificacao = 'correto' | 'parcial' | 'incorreto';

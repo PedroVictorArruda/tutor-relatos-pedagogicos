@@ -1,0 +1,38 @@
+[
+  {
+    "id": "D1",
+    "conceito": "C2",
+    "pergunta": "Qual das frases abaixo descreve em vez de julgar?",
+    "alternativas": [
+      "Pedro é preguiçoso.",
+      "Pedro ficou 10 minutos sentado sem pegar o lápis.",
+      "Pedro não gosta de estudar.",
+      "Pedro é desinteressado."
+    ],
+    "correta": 1
+  },
+  {
+    "id": "D2",
+    "conceito": "C4",
+    "pergunta": "Qual frase não usa rótulo?",
+    "alternativas": [
+      "Ana empurrou a colega e saiu andando.",
+      "Ana é agressiva.",
+      "Ana é mandona.",
+      "Ana é difícil."
+    ],
+    "correta": 0
+  },
+  {
+    "id": "D3",
+    "conceito": "C9",
+    "pergunta": "Qual registro de conflito não toma partido?",
+    "alternativas": [
+      "Bia provocou Leo.",
+      "Leo foi vítima de Bia.",
+      "Bia é a culpada.",
+      "Bia pegou o lápis de Leo; Leo disse 'não'."
+    ],
+    "correta": 3
+  }
+]
