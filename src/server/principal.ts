@@ -14,9 +14,9 @@ if (dados.conteudoDeExemplo.length > 0) {
   );
 }
 
-// LLM_MODO=simulado usa um avaliador falso (sem rede, sem chave): serve para desenvolver a
+// LLM_MODO=simulado (ou --simulado) usa um avaliador falso (sem rede, sem chave): serve para desenvolver a
 // tela e para demonstrar offline, nunca para avaliar pessoas de verdade.
-const simulado = process.env.LLM_MODO === 'simulado';
+const simulado = process.env.LLM_MODO === 'simulado' || process.argv.includes('--simulado');
 const cliente = simulado ? new ClienteSimuladoLocal() : criarClienteDoAmbiente(process.env);
 const app = criarApp({ dados, cliente });
 
