@@ -124,7 +124,7 @@ tests/           testes do motor e do avaliador
 docs/            pré-projeto
 ```
 
-Comandos: `npm test`, `npm run lint`, `npm run typecheck`, `npm run servidor` (LLM de verdade, precisa do `.env`), `npm run servidor:simulado` (avaliador falso, sem chave, só para desenvolver a tela), `npm run web` (tela em http://localhost:5173, com proxy de `/api/` para a porta 3001; rodar junto com um dos servidores), `npm run build` (gera `dist/web`), `npm run validar-dados` (confere `data/*.json`), `npm run testar-llm` (teste manual do avaliador com a chave). Contrato da API para a tela: `docs/api.md`.
+Comandos: `npm test`, `npm run lint`, `npm run typecheck`, `npm run servidor` (LLM de verdade, precisa do `.env`), `npm run servidor:simulado` (avaliador falso, sem chave, só para desenvolver a tela), `npm run web` (tela em http://localhost:5173, com proxy de `/api/` para a porta 3001; rodar junto com um dos servidores), `npm run build` (gera `dist/web`; depois disso `npm run servidor` e `npm run servidor:simulado` também servem a tela em http://localhost:3001, um comando só para a demonstração), `npm run validar-dados` (confere `data/*.json`), `npm run testar-llm` (teste manual do avaliador com a chave). Contrato da API para a tela: `docs/api.md`.
 
 ## Testes que precisam existir (motor, sem LLM)
 

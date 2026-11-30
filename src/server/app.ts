@@ -33,6 +33,8 @@ export interface OpcoesApp {
   tempoLimiteMs?: number;
   /** Onde registrar erros inesperados. Padrão: console.error. */
   registrar?: (mensagem: string) => void;
+  /** Pasta da tela já compilada (`npm run build`). Se informada, o servidor também serve a tela. */
+  pastaWeb?: string;
 }
 
 const MENSAGEM_ERRO_INTERNO =
@@ -52,7 +54,7 @@ const STATUS_DA_FALHA: Record<ErroAvaliacao, number> = {
  * feitos) e `sessao` (caso em andamento) a cada chamada e recebe os novos de volta.
  * Tudo que chega é validado. Dicas e relato modelo só saem quando o motor autoriza.
  */
-export function criarApp({ dados, cliente, tempoLimiteMs, registrar = console.error }: OpcoesApp): Express {
+export function criarApp({ dados, cliente, tempoLimiteMs, registrar = console.error, pastaWeb }: OpcoesApp): Express {
   const app = express();
   app.disable('x-powered-by');
   app.use(express.json({ limit: '100kb' }));
@@ -198,6 +200,10 @@ export function criarApp({ dados, cliente, tempoLimiteMs, registrar = console.er
       recomendado: proximoConceito(dados.grafo, resultado.notas),
     });
   });
+
+  // A tela é uma página só, sem rotas próprias: basta servir os arquivos. /api/* que não existe
+  // continua caindo no 404 em JSON abaixo (o static só responde a arquivos que existem).
+  if (pastaWeb) app.use(express.static(pastaWeb));
 
   app.use((_req, res) => {
     res.status(404).json({ erro: 'nao_encontrado', mensagem: 'Rota não encontrada.' });

@@ -1,3 +1,6 @@
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { aplicarDiagnostico, type Notas } from '../../src/engine/index';
 import { MENSAGENS_FALHA } from '../../src/tutor/index';
@@ -532,5 +535,29 @@ describe('jornada completa pela API (LLM simulado)', () => {
       expect(est.notas.C4).toBe(esperado);
     }
     expect(est.casosFeitos).toEqual(['C4-01', 'C4-02']);
+  });
+});
+
+describe('tela compilada', () => {
+  it('serve a tela quando recebe a pasta, sem tirar o 404 em JSON da API', async () => {
+    const pasta = mkdtempSync(join(tmpdir(), 'tela-'));
+    try {
+      writeFileSync(join(pasta, 'index.html'), '<!doctype html><title>Tela</title>');
+      const api = await subir(new ClienteSimulado([RESPOSTA_TUDO_CERTO]), { pastaWeb: pasta });
+      const tela = await api.get('/');
+      expect(tela.status).toBe(200);
+      expect(tela.texto).toContain('<title>Tela</title>');
+      expect((await api.get('/api/saude')).json).toEqual({ ok: true });
+      const naoExiste = await api.get('/api/nao-existe');
+      expect(naoExiste.status).toBe(404);
+      expect(naoExiste.json.erro).toBe('nao_encontrado');
+    } finally {
+      rmSync(pasta, { recursive: true, force: true });
+    }
+  });
+
+  it('sem a pasta, a raiz não é servida', async () => {
+    const api = await subir(new ClienteSimulado([RESPOSTA_TUDO_CERTO]));
+    expect((await api.get('/')).status).toBe(404);
   });
 });

@@ -1,9 +1,9 @@
 import { useMemo } from 'react';
 import { estaLiberado, statusConceito, type Grafo as GrafoDominio, type Notas } from '../../engine/index';
-import { MEDIDAS_GRAFO, posicionar, ROTULO_STATUS } from '../logica';
+import { caminhoSVG, MEDIDAS_GRAFO, posicionar, ROTULO_STATUS, TAMANHO_NO, trajetoDaSeta } from '../logica';
 
-const LARGURA_NO = 196;
-const ALTURA_NO = 86;
+const LARGURA_NO = TAMANHO_NO.largura;
+const ALTURA_NO = TAMANHO_NO.altura;
 
 interface Props {
   grafo: GrafoDominio;
@@ -36,19 +36,12 @@ export function Grafo({ grafo, notas, recomendado, selecionado, mudaram, onSelec
             </marker>
           </defs>
           {setas.map(({ de, para }) => {
-            const a = posicoes[de];
-            const b = posicoes[para];
-            if (!a || !b) return null;
-            const x1 = a.x;
-            const y1 = a.y + ALTURA_NO / 2;
-            const x2 = b.x;
-            const y2 = b.y - ALTURA_NO / 2 - 3;
-            const meio = (y1 + y2) / 2;
+            if (!posicoes[de] || !posicoes[para]) return null;
             const forte = selecionado === de || selecionado === para;
             return (
               <path
                 key={`${de}-${para}`}
-                d={`M ${x1} ${y1} C ${x1} ${meio}, ${x2} ${meio}, ${x2} ${y2}`}
+                d={caminhoSVG(trajetoDaSeta(de, para, posicoes))}
                 className={forte ? 'seta seta--forte' : 'seta'}
                 markerEnd={forte ? 'url(#ponta-forte)' : 'url(#ponta)'}
               />
