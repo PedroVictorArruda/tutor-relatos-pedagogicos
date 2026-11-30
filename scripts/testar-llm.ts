@@ -86,3 +86,38 @@ for (const { nome, esperado, texto } of relatos) {
   console.log(`  classificação do motor: ${classificarRelato(rubrica, resposta.criteriosAtendidos)}`);
   console.log(`  feedback: ${resposta.feedback}\n`);
 }
+
+// Checagem de conteúdo: o relato modelo de cada caso tem que passar na própria rubrica.
+// Se o avaliador reprova o modelo, o aluno que escrever igual ao modelo será reprovado:
+// ou o relato modelo, ou o texto do critério, precisa ser ajustado (por quem escreve o conteúdo).
+console.log('=== Relato modelo de cada caso (esperado: correto)');
+let problemas = 0;
+for (const c of casos) {
+  let rubricaDoCaso;
+  try {
+    rubricaDoCaso = rubricaDoConceito(rubricas, c.conceito);
+  } catch {
+    console.log(`  [pulado] ${c.id}: o conceito ${c.conceito} ainda não tem rubrica`);
+    continue;
+  }
+  const r = await avaliarRelato(
+    { caso: c, conceito: conceitoPorId(grafo, c.conceito), rubrica: rubricaDoCaso, dicasUsadas: 0, relato: c.relato_modelo },
+    { cliente },
+  );
+  if (!r.ok) {
+    problemas++;
+    console.log(`  [FALHOU] ${c.id}: ${r.erro}`);
+    continue;
+  }
+  const classe = classificarRelato(rubricaDoCaso, r.resposta.criteriosAtendidos);
+  if (classe === 'correto') {
+    console.log(`  [ok ] ${c.id}`);
+    continue;
+  }
+  problemas++;
+  const faltas = r.resposta.detalhes
+    .filter((d) => !d.atendido)
+    .map((d) => `${d.id}. ${rubricaDoCaso.criterios.find((k) => k.id === d.id)?.texto ?? ''}`);
+  console.log(`  [${classe.toUpperCase()}] ${c.id}: não atendeu ${faltas.join('; ')}`);
+}
+console.log(problemas === 0 ? '  Todos os relatos modelo passam.\n' : `  ${problemas} relato(s) modelo com problema: revise o relato ou o critério.\n`);
