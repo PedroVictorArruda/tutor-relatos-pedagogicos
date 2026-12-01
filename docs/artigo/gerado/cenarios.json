@@ -1,0 +1,659 @@
+{
+  "conteudoDeExemplo": [],
+  "resultados": [
+    {
+      "cenario": "acerta",
+      "notasAposDiagnostico": {
+        "C1": 10,
+        "C2": 60,
+        "C3": 60,
+        "C7": 10,
+        "C4": 40,
+        "C5": 50,
+        "C6": 50,
+        "C8": 50,
+        "C9": 30,
+        "C10": 40,
+        "C11": 40,
+        "C12": 30
+      },
+      "notasFinais": {
+        "C1": 70,
+        "C2": 80,
+        "C3": 80,
+        "C7": 70,
+        "C4": 80,
+        "C5": 70,
+        "C6": 70,
+        "C8": 70,
+        "C9": 70,
+        "C10": 80,
+        "C11": 80,
+        "C12": 70
+      },
+      "passos": [
+        {
+          "caso": "C1-01",
+          "conceito": "C1",
+          "recomendado": "C1",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (3/3 critérios): C1 +20"
+          ],
+          "notaAntes": 10,
+          "notaDepois": 30
+        },
+        {
+          "caso": "C1-02",
+          "conceito": "C1",
+          "recomendado": "C1",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (3/3 critérios): C1 +20"
+          ],
+          "notaAntes": 30,
+          "notaDepois": 50
+        },
+        {
+          "caso": "C1-03",
+          "conceito": "C1",
+          "recomendado": "C1",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (3/3 critérios): C1 +20"
+          ],
+          "notaAntes": 50,
+          "notaDepois": 70
+        },
+        {
+          "caso": "C2-01",
+          "conceito": "C2",
+          "recomendado": "C2",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (3/3 critérios): C2 +20"
+          ],
+          "notaAntes": 60,
+          "notaDepois": 80
+        },
+        {
+          "caso": "C3-01",
+          "conceito": "C3",
+          "recomendado": "C3",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C3 +20"
+          ],
+          "notaAntes": 60,
+          "notaDepois": 80
+        },
+        {
+          "caso": "C7-01",
+          "conceito": "C7",
+          "recomendado": "C7",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C7 +20"
+          ],
+          "notaAntes": 10,
+          "notaDepois": 30
+        },
+        {
+          "caso": "C7-02",
+          "conceito": "C7",
+          "recomendado": "C7",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C7 +20"
+          ],
+          "notaAntes": 30,
+          "notaDepois": 50
+        },
+        {
+          "caso": "C7-03",
+          "conceito": "C7",
+          "recomendado": "C7",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C7 +20"
+          ],
+          "notaAntes": 50,
+          "notaDepois": 70
+        },
+        {
+          "caso": "C4-01",
+          "conceito": "C4",
+          "recomendado": "C4",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (3/3 critérios): C4 +20"
+          ],
+          "notaAntes": 40,
+          "notaDepois": 60
+        },
+        {
+          "caso": "C4-02",
+          "conceito": "C4",
+          "recomendado": "C4",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (3/3 critérios): C4 +20"
+          ],
+          "notaAntes": 60,
+          "notaDepois": 80
+        },
+        {
+          "caso": "C5-01",
+          "conceito": "C5",
+          "recomendado": "C5",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C5 +20"
+          ],
+          "notaAntes": 50,
+          "notaDepois": 70
+        },
+        {
+          "caso": "C6-01",
+          "conceito": "C6",
+          "recomendado": "C6",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C6 +20"
+          ],
+          "notaAntes": 50,
+          "notaDepois": 70
+        },
+        {
+          "caso": "C8-01",
+          "conceito": "C8",
+          "recomendado": "C8",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C8 +20"
+          ],
+          "notaAntes": 50,
+          "notaDepois": 70
+        },
+        {
+          "caso": "C9-01",
+          "conceito": "C9",
+          "recomendado": "C9",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C9 +20"
+          ],
+          "notaAntes": 30,
+          "notaDepois": 50
+        },
+        {
+          "caso": "C9-02",
+          "conceito": "C9",
+          "recomendado": "C9",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C9 +20"
+          ],
+          "notaAntes": 50,
+          "notaDepois": 70
+        },
+        {
+          "caso": "C10-01",
+          "conceito": "C10",
+          "recomendado": "C10",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C10 +20"
+          ],
+          "notaAntes": 40,
+          "notaDepois": 60
+        },
+        {
+          "caso": "C10-02",
+          "conceito": "C10",
+          "recomendado": "C10",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C10 +20"
+          ],
+          "notaAntes": 60,
+          "notaDepois": 80
+        },
+        {
+          "caso": "C11-01",
+          "conceito": "C11",
+          "recomendado": "C11",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C11 +20"
+          ],
+          "notaAntes": 40,
+          "notaDepois": 60
+        },
+        {
+          "caso": "C11-02",
+          "conceito": "C11",
+          "recomendado": "C11",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C11 +20"
+          ],
+          "notaAntes": 60,
+          "notaDepois": 80
+        },
+        {
+          "caso": "C12-01",
+          "conceito": "C12",
+          "recomendado": "C12",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C12 +20"
+          ],
+          "notaAntes": 30,
+          "notaDepois": 50
+        },
+        {
+          "caso": "C12-02",
+          "conceito": "C12",
+          "recomendado": "C12",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C12 +20"
+          ],
+          "notaAntes": 50,
+          "notaDepois": 70
+        }
+      ],
+      "parou": "todos os conceitos dominados",
+      "recomendadoInicial": "C1"
+    },
+    {
+      "cenario": "erra",
+      "notasAposDiagnostico": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C7": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "C8": 0,
+        "C9": 0,
+        "C10": 0,
+        "C11": 0,
+        "C12": 0
+      },
+      "notasFinais": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C7": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "C8": 0,
+        "C9": 0,
+        "C10": 0,
+        "C11": 0,
+        "C12": 0
+      },
+      "passos": [
+        {
+          "caso": "C1-01",
+          "conceito": "C1",
+          "recomendado": "C1",
+          "roteiro": "nenhum critério atendido",
+          "eventos": [
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 1",
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 2",
+            "relato incorreto (0/3 critérios): C1 -5; mostra o relato modelo"
+          ],
+          "notaAntes": 0,
+          "notaDepois": 0
+        },
+        {
+          "caso": "C1-02",
+          "conceito": "C1",
+          "recomendado": "C1",
+          "roteiro": "nenhum critério atendido",
+          "eventos": [
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 1",
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 2",
+            "relato incorreto (0/3 critérios): C1 -5; mostra o relato modelo"
+          ],
+          "notaAntes": 0,
+          "notaDepois": 0
+        },
+        {
+          "caso": "C1-03",
+          "conceito": "C1",
+          "recomendado": "C1",
+          "roteiro": "nenhum critério atendido",
+          "eventos": [
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 1",
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 2",
+            "relato incorreto (0/3 critérios): C1 -5; mostra o relato modelo"
+          ],
+          "notaAntes": 0,
+          "notaDepois": 0
+        },
+        {
+          "caso": "C2-01",
+          "conceito": "C2",
+          "recomendado": "C1",
+          "roteiro": "nenhum critério atendido",
+          "eventos": [
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 1",
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 2",
+            "relato incorreto (0/3 critérios): C2 -5; mostra o relato modelo"
+          ],
+          "notaAntes": 0,
+          "notaDepois": 0
+        },
+        {
+          "caso": "C2-02",
+          "conceito": "C2",
+          "recomendado": "C1",
+          "roteiro": "nenhum critério atendido",
+          "eventos": [
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 1",
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 2",
+            "relato incorreto (0/3 critérios): C2 -5; mostra o relato modelo"
+          ],
+          "notaAntes": 0,
+          "notaDepois": 0
+        },
+        {
+          "caso": "C2-03",
+          "conceito": "C2",
+          "recomendado": "C1",
+          "roteiro": "nenhum critério atendido",
+          "eventos": [
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 1",
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 2",
+            "relato incorreto (0/3 critérios): C2 -5; mostra o relato modelo"
+          ],
+          "notaAntes": 0,
+          "notaDepois": 0
+        }
+      ],
+      "parou": "nenhum conceito liberado tem rubrica e caso disponíveis",
+      "recomendadoInicial": "C1"
+    },
+    {
+      "cenario": "misto",
+      "notasAposDiagnostico": {
+        "C1": 0,
+        "C2": 40,
+        "C3": 20,
+        "C7": 0,
+        "C4": 40,
+        "C5": 10,
+        "C6": 50,
+        "C8": 10,
+        "C9": 30,
+        "C10": 0,
+        "C11": 30,
+        "C12": 0
+      },
+      "notasFinais": {
+        "C1": 45,
+        "C2": 50,
+        "C3": 45,
+        "C7": 0,
+        "C4": 55,
+        "C5": 45,
+        "C6": 50,
+        "C8": 35,
+        "C9": 40,
+        "C10": 0,
+        "C11": 30,
+        "C12": 0
+      },
+      "passos": [
+        {
+          "caso": "C1-01",
+          "conceito": "C1",
+          "recomendado": "C1",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (3/3 critérios): C1 +20"
+          ],
+          "notaAntes": 0,
+          "notaDepois": 20
+        },
+        {
+          "caso": "C1-02",
+          "conceito": "C1",
+          "recomendado": "C1",
+          "roteiro": "pede ajuda antes, depois correto",
+          "eventos": [
+            "pediu ajuda antes de tentar (dica 1, nota não muda)",
+            "relato correto (3/3 critérios): C1 +10"
+          ],
+          "notaAntes": 20,
+          "notaDepois": 30
+        },
+        {
+          "caso": "C1-03",
+          "conceito": "C1",
+          "recomendado": "C1",
+          "roteiro": "parcial, depois correto",
+          "eventos": [
+            "relato parcial (2/3 critérios): C1 +5; libera dica 1",
+            "relato correto (3/3 critérios): C1 +10"
+          ],
+          "notaAntes": 30,
+          "notaDepois": 45
+        },
+        {
+          "caso": "C2-01",
+          "conceito": "C2",
+          "recomendado": "C1",
+          "roteiro": "erra todas as tentativas",
+          "eventos": [
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 1",
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 2",
+            "relato incorreto (0/3 critérios): C2 -5; mostra o relato modelo"
+          ],
+          "notaAntes": 40,
+          "notaDepois": 35
+        },
+        {
+          "caso": "C2-02",
+          "conceito": "C2",
+          "recomendado": "C1",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (3/3 critérios): C2 +20"
+          ],
+          "notaAntes": 35,
+          "notaDepois": 55
+        },
+        {
+          "caso": "C2-03",
+          "conceito": "C2",
+          "recomendado": "C1",
+          "roteiro": "pede ajuda antes, depois correto",
+          "eventos": [
+            "pediu ajuda antes de tentar (dica 1, nota não muda)",
+            "relato correto (3/3 critérios): C2 +10"
+          ],
+          "notaAntes": 55,
+          "notaDepois": 65
+        },
+        {
+          "caso": "C3-01",
+          "conceito": "C3",
+          "recomendado": "C1",
+          "roteiro": "parcial, depois correto",
+          "eventos": [
+            "relato parcial (2/4 critérios): C2 -5, C3 +5; libera dica 1",
+            "relato correto (4/4 critérios): C3 +10"
+          ],
+          "notaAntes": 20,
+          "notaDepois": 35
+        },
+        {
+          "caso": "C3-02",
+          "conceito": "C3",
+          "recomendado": "C1",
+          "roteiro": "erra todas as tentativas",
+          "eventos": [
+            "relato incorreto (0/4 critérios): C2 -5; libera dica 1",
+            "relato incorreto (0/4 critérios): sem mudança; libera dica 2",
+            "relato incorreto (0/4 critérios): C3 -5; mostra o relato modelo"
+          ],
+          "notaAntes": 35,
+          "notaDepois": 30
+        },
+        {
+          "caso": "C3-03",
+          "conceito": "C3",
+          "recomendado": "C1",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C3 +20"
+          ],
+          "notaAntes": 30,
+          "notaDepois": 50
+        },
+        {
+          "caso": "C4-01",
+          "conceito": "C4",
+          "recomendado": "C1",
+          "roteiro": "pede ajuda antes, depois correto",
+          "eventos": [
+            "pediu ajuda antes de tentar (dica 1, nota não muda)",
+            "relato correto (3/3 critérios): C4 +10"
+          ],
+          "notaAntes": 40,
+          "notaDepois": 50
+        },
+        {
+          "caso": "C4-02",
+          "conceito": "C4",
+          "recomendado": "C1",
+          "roteiro": "parcial, depois correto",
+          "eventos": [
+            "relato parcial (2/3 critérios): C4 +5; libera dica 1",
+            "relato correto (3/3 critérios): C4 +10"
+          ],
+          "notaAntes": 50,
+          "notaDepois": 65
+        },
+        {
+          "caso": "C4-03",
+          "conceito": "C4",
+          "recomendado": "C1",
+          "roteiro": "erra todas as tentativas",
+          "eventos": [
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 1",
+            "relato incorreto (0/3 critérios): sem mudança; libera dica 2",
+            "relato incorreto (0/3 critérios): C4 -5; mostra o relato modelo"
+          ],
+          "notaAntes": 65,
+          "notaDepois": 60
+        },
+        {
+          "caso": "C5-01",
+          "conceito": "C5",
+          "recomendado": "C1",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C5 +20"
+          ],
+          "notaAntes": 10,
+          "notaDepois": 30
+        },
+        {
+          "caso": "C5-02",
+          "conceito": "C5",
+          "recomendado": "C1",
+          "roteiro": "pede ajuda antes, depois correto",
+          "eventos": [
+            "pediu ajuda antes de tentar (dica 1, nota não muda)",
+            "relato correto (4/4 critérios): C5 +10"
+          ],
+          "notaAntes": 30,
+          "notaDepois": 40
+        },
+        {
+          "caso": "C5-03",
+          "conceito": "C5",
+          "recomendado": "C1",
+          "roteiro": "parcial, depois correto",
+          "eventos": [
+            "relato parcial (2/4 critérios): C3 -5, C5 +5; libera dica 1; sugere revisar C3",
+            "relato correto (4/4 critérios): C5 +10"
+          ],
+          "notaAntes": 40,
+          "notaDepois": 55
+        },
+        {
+          "caso": "C8-01",
+          "conceito": "C8",
+          "recomendado": "C1",
+          "roteiro": "erra todas as tentativas",
+          "eventos": [
+            "relato incorreto (0/4 critérios): C5 -5, C2 -5; libera dica 1",
+            "relato incorreto (0/4 critérios): sem mudança; libera dica 2",
+            "relato incorreto (0/4 critérios): C8 -5; mostra o relato modelo"
+          ],
+          "notaAntes": 10,
+          "notaDepois": 5
+        },
+        {
+          "caso": "C8-02",
+          "conceito": "C8",
+          "recomendado": "C1",
+          "roteiro": "correto de primeira",
+          "eventos": [
+            "relato correto (4/4 critérios): C8 +20"
+          ],
+          "notaAntes": 5,
+          "notaDepois": 25
+        },
+        {
+          "caso": "C8-03",
+          "conceito": "C8",
+          "recomendado": "C1",
+          "roteiro": "pede ajuda antes, depois correto",
+          "eventos": [
+            "pediu ajuda antes de tentar (dica 1, nota não muda)",
+            "relato correto (4/4 critérios): C8 +10"
+          ],
+          "notaAntes": 25,
+          "notaDepois": 35
+        },
+        {
+          "caso": "C9-01",
+          "conceito": "C9",
+          "recomendado": "C1",
+          "roteiro": "parcial, depois correto",
+          "eventos": [
+            "relato parcial (2/4 critérios): C9 +5; libera dica 1",
+            "relato correto (4/4 critérios): C9 +10"
+          ],
+          "notaAntes": 30,
+          "notaDepois": 45
+        },
+        {
+          "caso": "C9-02",
+          "conceito": "C9",
+          "recomendado": "C1",
+          "roteiro": "erra todas as tentativas",
+          "eventos": [
+            "relato incorreto (0/4 critérios): C4 -5, C5 -5; libera dica 1; sugere revisar C5",
+            "relato incorreto (0/4 critérios): sem mudança; libera dica 2; sugere revisar C5",
+            "relato incorreto (0/4 critérios): C9 -5; mostra o relato modelo; sugere revisar C5"
+          ],
+          "notaAntes": 45,
+          "notaDepois": 40
+        }
+      ],
+      "parou": "nenhum conceito liberado tem rubrica e caso disponíveis",
+      "recomendadoInicial": "C1"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "D1",
+    "conceito": "C2",
+    "pergunta": "Qual das frases abaixo descreve em vez de julgar?",
+    "alternativas": [
+      "Pedro é preguiçoso.",
+      "Pedro ficou 10 minutos sentado sem pegar o lápis durante a atividade.",
+      "Pedro não gosta de estudar.",
+      "Pedro é desinteressado."
+    ],
+    "correta": 1
+  },
+  {
+    "id": "D2",
+    "conceito": "C3",
+    "pergunta": "Qual das frases abaixo descreve uma cena completa, com quem participou, onde, quando e o que aconteceu?",
+    "alternativas": [
+      "A atividade foi ótima e as crianças se divertiram.",
+      "Davi e Júlia estavam brincando de forma agressiva.",
+      "Na terça, no pátio, depois do lanche, Davi e Júlia empilharam blocos e a torre caiu.",
+      "Houve uma confusão com os blocos hoje."
+    ],
+    "correta": 2
+  },
+  {
+    "id": "D3",
+    "conceito": "C4",
+    "pergunta": "Qual das frases abaixo registra o episódio sem usar rótulo sobre a criança?",
+    "alternativas": [
+      "Rafael pegou o pincel de Clara e saiu andando.",
+      "Rafael é egoísta.",
+      "Rafael sempre quer tudo para ele.",
+      "Rafael é uma criança difícil."
+    ],
+    "correta": 0
+  },
+  {
+    "id": "D4",
+    "conceito": "C5",
+    "pergunta": "Qual das frases abaixo registra a fala de forma literal?",
+    "alternativas": [
+      "Lívia pediu para ser a mãe.",
+      "Lívia deu ordens ao colega durante a brincadeira.",
+      "Lívia combinou os papéis da brincadeira.",
+      "Lívia disse a Gael: “Você é o pai e eu sou a mãe.”"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "D5",
+    "conceito": "C6",
+    "pergunta": "Qual dos registros abaixo informa o que aconteceu antes e depois do episódio principal?",
+    "alternativas": [
+      "Gustavo gritou e Sara pegou a tesoura.",
+      "Sara esperou dez minutos sem a tesoura. Depois, pegou-a da mão de Gustavo, que gritou. Em seguida, a professora combinou cinco minutos de uso para cada um.",
+      "Gustavo e Sara brigaram pela tesoura.",
+      "Sara pegou a tesoura de Gustavo, que gritou."
+    ],
+    "correta": 1
+  },
+  {
+    "id": "D6",
+    "conceito": "C8",
+    "pergunta": "Qual das afirmações abaixo está sustentada por evidência observada?",
+    "alternativas": [
+      "Vítor é medroso.",
+      "Vítor não gosta de brincar no parque.",
+      "Parece que Vítor está ganhando confiança: no parque, parou um minuto no alto do escorregador e voltou pela escada; depois, subiu de novo e desceu.",
+      "Vítor é um menino inseguro e dependente."
+    ],
+    "correta": 2
+  },
+  {
+    "id": "D7",
+    "conceito": "C9",
+    "pergunta": "Qual das frases abaixo registra um conflito entre duas crianças sem tomar partido?",
+    "alternativas": [
+      "Murilo empurrou Nina com as duas mãos e ela caiu sentada. Em seguida, Nina deu um tapa no braço dele.",
+      "Murilo, que é muito agressivo, empurrou Nina.",
+      "Nina, coitada, foi empurrada sem motivo.",
+      "Nina revidou a agressão de Murilo."
+    ],
+    "correta": 0
+  },
+  {
+    "id": "D8",
+    "conceito": "C10",
+    "pergunta": "Qual das frases abaixo relaciona a observação ao desenvolvimento da criança com o cuidado necessário?",
+    "alternativas": [
+      "Mateus tem atraso na coordenação.",
+      "Mateus vai ter dificuldade de aprendizagem.",
+      "Mateus é um aluno talentoso em matemática.",
+      "Mateus empilhou cinco blocos e refez a torre com a base mais larga, o que pode indicar que ele está aprendendo sobre equilíbrio."
+    ],
+    "correta": 3
+  },
+  {
+    "id": "D9",
+    "conceito": "C11",
+    "pergunta": "O que uma boa síntese de três relatos de uma criança deve fazer?",
+    "alternativas": [
+      "Copiar os três relatos, um depois do outro.",
+      "Mostrar o que mudou ao longo do período, apoiado em episódios dos relatos.",
+      "Dizer como a criança é, em uma só palavra.",
+      "Resumir apenas o relato mais recente."
+    ],
+    "correta": 1
+  },
+  {
+    "id": "D10",
+    "conceito": "C12",
+    "pergunta": "Qual dos trechos abaixo é o mais adequado para um texto dirigido à família?",
+    "alternativas": [
+      "Seu filho é muito agressivo e precisa de acompanhamento.",
+      "Eduardo empurrou o Marcos duas vezes no pátio.",
+      "Em março, Eduardo empurrou um colega ao perder o lugar na fila; em maio, usou palavras e esperou. Ele está aprendendo a lidar com a espera.",
+      "Eduardo tem problemas de comportamento que preocupam a equipe."
+    ],
+    "correta": 2
+  }
+]
