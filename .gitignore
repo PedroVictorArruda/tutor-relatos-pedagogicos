@@ -12,3 +12,11 @@ coverage/
 .DS_Store
 Thumbs.db
 *.log
+
+# LaTeX do artigo (o PDF e os fontes ficam; os auxiliares não)
+docs/artigo/*.aux
+docs/artigo/*.log
+docs/artigo/*.bbl
+docs/artigo/*.blg
+docs/artigo/*.out
+docs/artigo/*.toc

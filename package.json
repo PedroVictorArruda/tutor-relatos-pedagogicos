@@ -17,7 +17,9 @@
     "servidor:simulado": "node --import tsx src/server/principal.ts --simulado",
     "validar-dados": "node --import tsx scripts/validar-dados.ts",
     "web": "vite --config vite.config.ts",
-    "build": "vite build --config vite.config.ts"
+    "build": "vite build --config vite.config.ts",
+    "cenarios": "node --import tsx scripts/cenarios.ts",
+    "figura-grafo": "node --import tsx scripts/figura-grafo.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

@@ -1,0 +1,41 @@
+\begin{tikzpicture}[
+  no/.style={circle, draw, thick, minimum size=0.9cm, inner sep=0pt, font=\small, fill=white},
+  objetivo/.style={no, double, double distance=1.2pt},
+  seta/.style={-{Stealth[length=2mm]}, shorten >=1pt, shorten <=1pt}]
+  \node[font=\footnotesize] at (0.00, 2.60) {Nível 0};
+  \node[font=\footnotesize] at (2.60, 2.60) {Nível 1};
+  \node[font=\footnotesize] at (5.20, 2.60) {Nível 2};
+  \node[font=\footnotesize] at (7.80, 2.60) {Nível 3};
+  \node[font=\footnotesize] at (10.40, 2.60) {Nível 4};
+  \node[font=\footnotesize] at (13.00, 2.60) {Nível 5};
+  \node[no] (C1) at (0.00, 0.75) {C1};
+  \node[no] (C2) at (0.00, -0.75) {C2};
+  \node[no] (C3) at (2.60, 0.75) {C3};
+  \node[no] (C7) at (2.60, -0.75) {C7};
+  \node[objetivo] (C4) at (5.20, 0.00) {C4};
+  \node[no] (C5) at (5.20, 1.50) {C5};
+  \node[no] (C6) at (5.20, -1.50) {C6};
+  \node[no] (C8) at (7.80, -0.75) {C8};
+  \node[objetivo] (C9) at (7.80, 0.75) {C9};
+  \node[no] (C10) at (10.40, 0.75) {C10};
+  \node[no] (C11) at (10.40, -0.75) {C11};
+  \node[objetivo] (C12) at (13.00, 0.00) {C12};
+  \draw[seta] (C2) to (C3);
+  \draw[seta] (C1) to (C7);
+  \draw[seta] (C2) to[bend left=15] (C4);
+  \draw[seta] (C3) to (C4);
+  \draw[seta] (C3) to (C5);
+  \draw[seta] (C3) to (C6);
+  \draw[seta] (C2) to[bend right=45] (C8);
+  \draw[seta] (C5) to (C8);
+  \draw[seta] (C4) to (C9);
+  \draw[seta] (C5) to (C9);
+  \draw[seta] (C6) to (C9);
+  \draw[seta] (C1) to[bend left=30] (C10);
+  \draw[seta] (C8) to (C10);
+  \draw[seta] (C6) to[bend right=15] (C11);
+  \draw[seta] (C8) to (C11);
+  \draw[seta] (C7) to[bend right=45] (C12);
+  \draw[seta] (C10) to (C12);
+  \draw[seta] (C11) to (C12);
+\end{tikzpicture}

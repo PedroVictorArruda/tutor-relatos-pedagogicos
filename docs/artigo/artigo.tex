@@ -1,0 +1,141 @@
+% Mini-artigo de demonstração do ITS (IMD0511, Unidade 3).
+% Modelo: SBC Conferences Template (sbc-template.sty e sbc-template.bst). No Overleaf, use o
+% modelo "SBC Conference Template" e substitua o .tex principal por este arquivo.
+% Tudo que ainda depende de resultado, link ou dado pessoal está marcado com \pend{...}.
+% Para achar o que falta: procure por "PENDENTE" no PDF ou por "\pend{" neste arquivo.
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage[brazilian]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,bending}
+\usepackage[alf]{abntex2cite} % referências no formato ABNT (NBR 6023)
+
+\sloppy
+
+\newcommand{\pend}[1]{\textbf{[PENDENTE: #1]}}
+
+\title{Um tutor inteligente para ensinar professoras e estudantes de pedagogia a escrever relatos pedagógicos descritivos}
+
+\author{Pedro Victor Arruda Câmara Vilela Cid\inst{1}, Vitor Fraifer Palhano dos Anjos\inst{1}}
+
+\address{Instituto Metrópole Digital -- Universidade Federal do Rio Grande do Norte (IMD/UFRN)\\
+  Natal -- RN -- Brasil
+  \email{\pend{e-mail do Pedro Victor}, \pend{e-mail do Vitor}}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Pedagogical reports about children are most useful when they describe what was observed instead of labeling the child, but this skill is hard to practice alone and hard to receive feedback on in large classes. We present a tutor for teachers and pedagogy students that teaches this skill through short written cases. A language model only reads the student's report against a rubric and says which criteria were met, quoting the supporting passage; ordinary code validates this answer, updates a 0--100 score for each of 12 concepts, and chooses what comes next. In three scenarios simulated by the authors, the rules behaved as designed: a student who gets everything right mastered all 12 concepts, while one who gets everything wrong, and one who mixes answers, ran out of cases before progressing.
+\end{abstract}
+
+\begin{resumo}
+Relatos pedagógicos sobre crianças são mais úteis quando descrevem o que foi observado em vez de rotular a criança, mas essa habilidade é difícil de treinar sozinho e difícil de receber retorno em turmas grandes. Apresentamos um tutor para professoras e estudantes de pedagogia que ensina essa habilidade com casos curtos escritos pelo aluno. Um modelo de linguagem apenas lê o relato contra uma rubrica e diz quais critérios foram atendidos, citando o trecho que os sustenta; o código valida essa resposta, atualiza uma nota de 0 a 100 para cada um de 12 conceitos e escolhe o que vem a seguir. Em três cenários simulados pelos autores, as regras se comportaram como planejado: o aluno que acerta tudo dominou os 12 conceitos, enquanto o que erra tudo e o que mistura acertos e erros ficaram sem casos para avançar.
+\end{resumo}
+
+\section{Introdução: o problema}
+
+O aluno que o tutor atende é a professora de educação infantil, ou a estudante de pedagogia, que precisa registrar o que observa nas crianças. Esses registros são lidos depois pela professora do ano seguinte, pela coordenação e pela família, e só ajudam se disserem o que a criança fez, em que situação e com quem, e não o que a autora concluiu. Frases como ``ele é agressivo'' resumem um julgamento e escondem o fato; quem lê não consegue conferir nem discordar.
+
+A dificuldade é separar o que se viu do que se concluiu, e manter essa separação ao escrever com pressa. Sozinho, o erro raramente aparece: o relato parece razoável a quem o escreveu. Em uma turma grande, o retorno individual sobre cada texto é caro e demora a chegar.
+
+Depois de usar o tutor, o aluno deve conseguir: (i) descrever uma situação sem rótulos sobre a criança, apenas com ações observáveis; (ii) registrar um conflito entre crianças com as falas e ações de cada uma e com o que aconteceu antes e depois; e (iii) escrever sobre uma criança para a família. Para isso, o tutor propõe casos fictícios de sala, avalia o relato do aluno critério por critério e, se preciso, dá dicas graduadas até o aluno acertar ou ver um relato modelo.
+
+\section{Trabalhos relacionados: o que já existe}
+
+Hoje esse conteúdo costuma ser estudado em textos de formação e em orientações oficiais sobre a documentação pedagógica na educação infantil \cite{brasil2009dcnei}, com retorno pontual de uma professora ou colega. Uma alternativa recente é pedir a um chatbot de IA generativa que revise o texto; o retorno é imediato, mas o critério muda a cada pergunta, o chatbot pode reescrever o relato no lugar do aluno e nada acompanha o que o aluno já domina.
+
+Tutores inteligentes para escrita existem há anos. O Writing Pal ensina estratégias de redação argumentativa com retorno automático e prática guiada \cite{roscoe2014writingpal}. Em geral, esses sistemas se organizam em um laço externo, que escolhe o próximo conteúdo a partir de um modelo do aluno, e um laço interno, que ajuda dentro de cada exercício \cite{vanlehn2006behavior}. Sistemas desse tipo, em diversas áreas, têm efeito próximo ao de um tutor humano \cite{vanlehn2011relative}. Nosso tutor segue essa organização, mas a aplica a um texto sem resposta única: o relato sobre uma criança. A diferença está em onde fica cada decisão: o modelo de linguagem só avalia o texto contra critérios explícitos, e regras em código, testadas, escolhem o conceito, calculam a nota e decidem se o aluno dominou algo.
+
+\section{Solução proposta: o tutor}
+
+\subsection{Uma sessão de uso}
+
+A Figura~\ref{fig:tela} mostra a tela do tutor. Uma sessão típica, de uma aluna fictícia, segue seis passos.
+
+\begin{enumerate}
+  \item A aluna abre o tutor e responde a um diagnóstico de dez questões de múltipla escolha.
+  \item O grafo aparece colorido pelas notas; o tutor destaca o conceito recomendado e marca com borda tracejada os que têm pré-requisito fraco.
+  \item Ela escolhe um conceito e recebe um caso: por exemplo, uma criança puxa um carrinho da mão de outra, sai correndo e o devolve quando a professora se aproxima.
+  \item Ela escreve o relato no chat (ou pede ajuda antes, o que gasta uma dica). O tutor mostra, critério por critério, o que o texto atende, com o trecho que justifica.
+  \item Se faltar algo, vêm até duas dicas: primeiro o critério que falta, depois um exemplo de outra situação, e ela reescreve.
+  \item O caso termina quando o relato atende a todos os critérios ou, depois das duas dicas, com o relato modelo. A nota é atualizada no grafo e o tutor recomenda o próximo conceito.
+\end{enumerate}
+
+\begin{figure}[ht]
+\centering
+\IfFileExists{figuras/tela.png}{\includegraphics[width=0.75\linewidth]{figuras/tela.png}}{\fbox{\parbox{0.9\linewidth}{\pend{inserir captura de tela do tutor em figuras/tela.png, com dados fictícios, mostrando grafo e chat}}}}
+\caption{Tela principal do tutor: grafo de conceitos (esquerda) e conversa sobre um caso (direita).}
+\label{fig:tela}
+\end{figure}
+
+\subsection{Como o tutor funciona}
+
+\textbf{O que ele sabe ensinar.} O conteúdo é um grafo de 12 conceitos em 6 níveis, com 18 setas de pré-requisito (Figura~\ref{fig:grafo}). Os conceitos vão de ideias básicas, como separar fato de interpretação, até três objetivos finais: linguagem sem rótulos, registro de conflito entre crianças e escrita para a família. Cada conceito tem uma rubrica de três a quatro critérios e três casos fictícios, sem dados de crianças reais.
+
+\begin{figure}[ht]
+\centering
+\resizebox{\linewidth}{!}{%
+\input{gerado/grafo.tex}%
+}
+\caption{Grafo de conceitos. Cada seta vai do pré-requisito ao conceito que depende dele; a borda dupla marca os três objetivos finais (C4, C9 e C12).}
+\label{fig:grafo}
+\end{figure}
+
+\textbf{O que ele registra do aluno.} Para cada conceito o tutor guarda uma nota de 0 a 100, que começa em 0. Abaixo de 30 o conceito é iniciante, de 30 a 69 está em progresso e a partir de 70 é dominado. No diagnóstico, cada acerto soma 30 pontos ao conceito e 10 a cada pré-requisito direto; erro não muda nada. Em um caso, um relato que atende a todos os critérios soma 20 pontos se for de primeira, 10 depois de uma dica e 5 depois de duas; um relato que atende ao menos metade soma 5, uma vez por caso; se continua incorreto depois das duas dicas, perde 5. Pedir ajuda antes de tentar não muda a nota, mas gasta uma dica. Alguns critérios são herdados de um pré-requisito (num relato de conflito, ``não usa rótulo'' pertence à linguagem sem rótulos): quando um deles falha, é o pré-requisito dono do critério que perde 5 pontos, uma vez por caso, e o tutor sugere revisá-lo se estiver abaixo de 50. O estado fica só na memória durante a sessão.
+
+\textbf{Como decide o que vem a seguir e como ajuda.} Um conceito está liberado quando todos os seus pré-requisitos diretos têm nota 50 ou mais. O tutor recomenda o conceito liberado, ainda não dominado, de menor nível. Se a aluna escolhe um conceito com pré-requisito abaixo de 50, o tutor sugere revisar esse pré-requisito, mas a decisão final é dela. Dentro de um caso, a ajuda tem no máximo duas dicas e só depois vem o relato modelo.
+
+\textbf{Onde entra o modelo de linguagem.} A cada relato, o servidor envia ao modelo o caso, a rubrica numerada, o número de dicas já usadas e o texto da aluna. O modelo devolve, em JSON, quais critérios foram atendidos, com o trecho do relato que os justifica, e um texto de retorno. Antes de usar a resposta, o código a valida: se o JSON for inválido, tenta uma vez de novo e depois mostra um erro sem alterar a nota; descarta critérios que não existem na rubrica; só aceita um critério como atendido se o trecho citado aparece de fato no relato; e trata como não atendido o que o modelo omitiu. Só então classifica o relato (correto, parcial ou incorreto) e aplica a regra. O modelo é o Claude Haiku 5.5, pela API da Anthropic, atrás de uma interface que permite trocar de provedor.
+
+\subsection{Decisões de design}
+
+\textbf{O modelo de linguagem avalia, o código decide.} Um modelo de linguagem pode errar ou variar de uma chamada para outra; se calculasse a nota ou escolhesse o conceito, esse erro mudaria o que a aluna estuda. Por isso ele só verifica critérios explícitos, e a nota depende de regras em código. A ideia de aprendizagem é que o retorno seja ligado a critérios conhecidos da tarefa e diga o que falta \cite{hattie2007feedback}; exigir o trecho como prova impede aprovar por impressão geral.
+
+\textbf{Dicas graduadas e o relato modelo no fim.} A primeira dica só aponta o critério que falta; a segunda dá um exemplo parecido em outra situação; só depois vem o relato modelo. A ideia vem do apoio gradual, que diminui quando o aprendiz avança \cite{wood1976tutoring}, e dos exemplos resolvidos \cite{sweller1985workedexamples}; o exemplo de outra situação evita escrever o relato pela aluna. A nota paga menos a cada dica usada, mas pedir ajuda nunca tira pontos.
+\section{Avaliação: o tutor funcionando}
+
+Avaliamos o tutor com três alunos \textbf{simulados pelo grupo}: um que acerta tudo, um que erra tudo e um misto. Os cenários rodam o motor real sobre o grafo e os arquivos de conteúdo; quais critérios cada relato atende vem de um roteiro, sem chamar o modelo de linguagem. O aluno misto alterna relato correto de primeira, pedido de ajuda antes de tentar, relato parcial seguido de correto e relato incorreto até o fim. Esses cenários mostram que o sistema se comporta como planejado; não medem aprendizagem de alunos reais. Em todos, o aluno segue o tutor: estuda o conceito liberado de menor nível e, quando seus três casos acabam, passa ao próximo liberado.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\input{gerado/tabela-cenarios.tex}
+\caption{Notas por conceito depois do diagnóstico (Diag.) e ao final de cada cenário simulado. Em negrito, conceitos dominados (nota $\geq 70$).}
+\label{tab:cenarios}
+\end{table}
+
+\textbf{Aluno que acerta tudo.} Acerta todo o diagnóstico e escreve cada relato corretamente de primeira. O tutor recomendou primeiro a finalidade do registro, que o diagnóstico não avalia e por isso começa em 10. O aluno fez 21 casos, todos corretos de primeira (+20 cada), e terminou com os 12 conceitos dominados (nota $\geq 70$). O comportamento foi o esperado. Mesmo esse aluno precisou de três casos nos conceitos de finalidade e de ética, que ficam fora do diagnóstico e só recebem pontos indiretos.
+
+\textbf{Aluno que erra tudo.} Erra todo o diagnóstico e não atende a nenhum critério. O tutor liberou apenas os dois conceitos de nível 0. Em cada um dos seis casos, o aluno recebeu a primeira dica, depois a segunda e só então o relato modelo, com a nota presa em 0 (18 relatos incorretos, 6 relatos modelo, nenhuma nota negativa). A regra se comportou como planejado, mas há um impasse: os demais conceitos exigem 50 pontos nesses dois e o tutor não repete casos, então o aluno fica sem o que estudar.
+
+\textbf{Aluno misto.} Acerta metade do diagnóstico e alterna os relatos descritos acima. Fez 20 casos, com 5 pedidos de ajuda antes de tentar, 5 relatos parciais e 5 relatos modelo. Quando um critério herdado falhou, o pré-requisito dono perdeu 5 pontos (num caso de descrever uma cena, fato e interpretação perdeu 5), e o tutor sugeriu revisar um pré-requisito abaixo de 50 em quatro ocasiões. No fim, nenhum conceito estava dominado: nove em progresso e três iniciantes, entre eles escrever para a família. A regra se comportou como esperado; a parada em 20 casos veio de novo do número de casos.
+
+\section{Conclusão: limites e próximos passos}
+
+A regra de atualização é simples e tem limites. Ela não considera esquecimento: uma nota alta hoje continua alta semanas depois. Também não considera acerto por chute: o diagnóstico tem quatro alternativas, e uma resposta ao acaso soma pontos. Os valores da tabela de pontos são escolhas do grupo, ainda sem calibração com alunos reais. Há também um limite de conteúdo: o tutor tem três casos por conceito e não repete casos, e os cenários da seção anterior mostram que quem erra muito pode esgotá-los sem chegar a conceitos mais avançados.
+
+Nesta versão o tutor não guarda dados entre sessões (não há login nem histórico) e não gera casos nem rubricas por conta própria: o grupo os prepara e revisa. Ele também não é o sistema de registro da escola, com pasta por criança ou relatório automático.
+
+O principal risco é o modelo de linguagem aprovar um relato que a rubrica reprovaria, ou o contrário; exigir o trecho literal reduz esse risco, mas um trecho pode existir sem provar o critério. Há também o risco de a aluna colar no chat dados de uma criança real, que seguiriam para um serviço externo; por isso os casos são fictícios. \pend{a tela ainda não traz esse aviso: adicionar antes da demonstração, ou reescrever esta frase}
+
+O próximo passo é testar o tutor com estudantes de pedagogia, comparar a decisão do avaliador com a de professoras e ajustar a tabela de pontos a partir desses dados.
+
+\section*{Demonstração e disponibilidade}
+
+\noindent\textbf{Demonstração:} \pend{URL por extenso do vídeo de até 8 minutos, aberta sem login}
+
+\noindent\textbf{Disponibilidade:} tutor: \pend{URL do tutor, ou instruções para rodar}; código: \url{https://github.com/PedroVictorArruda/tutor-relatos-pedagogicos} \pend{o repositório está privado; tornar público ou dar acesso ao professor, e conferir que não há chave de API no histórico}
+
+\noindent\textbf{Declaração de uso de IA.} Os autores utilizaram o Claude Sonnet 5.5 (Anthropic), por meio do Claude Code, para gerar parte do código e dos testes do tutor, para criar os programas que geram a Figura~\ref{fig:grafo} e a Tabela~\ref{tab:cenarios}, para redigir uma primeira versão deste texto e para escrever rascunhos das rubricas, dos casos fictícios, dos relatos modelo e das questões do diagnóstico, que os autores revisaram e ajustaram. \pend{só mantenha ``revisaram e ajustaram'' depois de revisar de fato rubricas, casos, relatos modelo e questões; conferir também se houve outras ferramentas ou finalidades} Todo o conteúdo foi revisado pelos autores, que assumem integral responsabilidade pelo texto, pelo código e pelos resultados.
+
+\bibliographystyle{abntex2-alf}
+\bibliography{referencias}
+
+\end{document}

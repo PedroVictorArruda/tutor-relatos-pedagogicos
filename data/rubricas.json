@@ -1,0 +1,107 @@
+[
+  {
+    "conceito": "C1",
+    "criterios": [
+      { "id": 1, "texto": "Diz quem vai ler o registro depois (por exemplo, a professora do próximo ano, a coordenação ou a família)", "herdado_de": null },
+      { "id": 2, "texto": "Diz para que o registro vai servir (por exemplo, acompanhar o desenvolvimento, planejar atividades ou conversar com a família)", "herdado_de": null },
+      { "id": 3, "texto": "Registra da cena o que serve a essa finalidade", "herdado_de": null }
+    ]
+  },
+  {
+    "conceito": "C2",
+    "criterios": [
+      { "id": 1, "texto": "Na parte do que viu, só descreve ações ou falas observadas, sem julgamento", "herdado_de": null },
+      { "id": 2, "texto": "Na parte do que pensa, deixa claro que é uma interpretação (por exemplo, com “parece”, “talvez” ou “minha impressão é”)", "herdado_de": null },
+      { "id": 3, "texto": "A interpretação tem ligação com o que foi descrito como observado", "herdado_de": null }
+    ]
+  },
+  {
+    "conceito": "C3",
+    "criterios": [
+      { "id": 1, "texto": "Diz quem participou da cena", "herdado_de": null },
+      { "id": 2, "texto": "Diz onde e quando a cena aconteceu", "herdado_de": null },
+      { "id": 3, "texto": "Conta o que aconteceu, na ordem em que aconteceu", "herdado_de": null },
+      { "id": 4, "texto": "Não inclui julgamento nem interpretação", "herdado_de": "C2" }
+    ]
+  },
+  {
+    "conceito": "C7",
+    "criterios": [
+      { "id": 1, "texto": "Não cita o nome de outras crianças ao registrar sobre uma criança", "herdado_de": null },
+      { "id": 2, "texto": "Não registra informação sensível que não seja necessária ao acompanhamento da criança (por exemplo, o que a família contou em confiança ou dados de outras famílias)", "herdado_de": null },
+      { "id": 3, "texto": "Registra apenas o que serve à finalidade do registro", "herdado_de": "C1" },
+      { "id": 4, "texto": "Diz quem pode ter acesso ao registro", "herdado_de": null }
+    ]
+  },
+  {
+    "conceito": "C4",
+    "criterios": [
+      { "id": 1, "texto": "Não usa rótulo sobre a pessoa", "herdado_de": null },
+      { "id": 2, "texto": "Descreve a ação observável", "herdado_de": null },
+      { "id": 3, "texto": "Não atribui intenção", "herdado_de": null }
+    ]
+  },
+  {
+    "conceito": "C5",
+    "criterios": [
+      { "id": 1, "texto": "Registra pelo menos uma fala entre aspas, exatamente como foi dita, sem resumir nem trocar por outras palavras", "herdado_de": null },
+      { "id": 2, "texto": "Diz quem falou cada fala", "herdado_de": null },
+      { "id": 3, "texto": "Registra as ações na ordem em que aconteceram", "herdado_de": null },
+      { "id": 4, "texto": "Diz quem participou e onde a cena aconteceu", "herdado_de": "C3" }
+    ]
+  },
+  {
+    "conceito": "C6",
+    "criterios": [
+      { "id": 1, "texto": "Informa o que aconteceu antes do episódio principal", "herdado_de": null },
+      { "id": 2, "texto": "Informa o que aconteceu depois do episódio principal", "herdado_de": null },
+      { "id": 3, "texto": "Apresenta o antes, o episódio principal e o depois, na ordem em que aconteceram", "herdado_de": null },
+      { "id": 4, "texto": "Diz quem participou e onde a cena aconteceu", "herdado_de": "C3" }
+    ]
+  },
+  {
+    "conceito": "C8",
+    "criterios": [
+      { "id": 1, "texto": "Faz uma afirmação sobre a criança", "herdado_de": null },
+      { "id": 2, "texto": "Sustenta a afirmação com pelo menos duas ações ou falas observadas na cena", "herdado_de": null },
+      { "id": 3, "texto": "Registra pelo menos uma fala ou ação de forma literal, como aconteceu", "herdado_de": "C5" },
+      { "id": 4, "texto": "Apresenta a afirmação como interpretação apoiada nos fatos, e não como se fosse um fato", "herdado_de": "C2" }
+    ]
+  },
+  {
+    "conceito": "C9",
+    "criterios": [
+      { "id": 1, "texto": "Não usa rótulo sobre nenhuma das crianças", "herdado_de": "C4" },
+      { "id": 2, "texto": "Registra falas e ações das duas crianças como aconteceram", "herdado_de": "C5" },
+      { "id": 3, "texto": "Informa o que aconteceu antes e depois do conflito", "herdado_de": null },
+      { "id": 4, "texto": "Não toma partido", "herdado_de": null }
+    ]
+  },
+  {
+    "conceito": "C10",
+    "criterios": [
+      { "id": 1, "texto": "Descreve o que a criança fez ou disse", "herdado_de": null },
+      { "id": 2, "texto": "Relaciona a observação a um aspecto nomeado do desenvolvimento ou da aprendizagem (por exemplo, linguagem, coordenação, autonomia ou convivência com colegas)", "herdado_de": null },
+      { "id": 3, "texto": "Apresenta essa relação como possibilidade ou hipótese, sem fazer diagnóstico", "herdado_de": null },
+      { "id": 4, "texto": "Apoia a relação em pelo menos duas observações descritas no relato", "herdado_de": "C8" }
+    ]
+  },
+  {
+    "conceito": "C11",
+    "criterios": [
+      { "id": 1, "texto": "Cobre os três relatos, sem deixar nenhum de fora", "herdado_de": null },
+      { "id": 2, "texto": "Mostra o que mudou ao longo do período, dizendo como a criança estava no começo e como está no fim", "herdado_de": "C6" },
+      { "id": 3, "texto": "Apoia cada afirmação em um episódio dos relatos", "herdado_de": "C8" },
+      { "id": 4, "texto": "Não usa rótulos sobre a criança", "herdado_de": null }
+    ]
+  },
+  {
+    "conceito": "C12",
+    "criterios": [
+      { "id": 1, "texto": "Usa linguagem acessível e respeitosa para a família, sem rótulos e sem termos técnicos", "herdado_de": null },
+      { "id": 2, "texto": "Resume o período contando episódios dos relatos", "herdado_de": "C11" },
+      { "id": 3, "texto": "Relaciona o que a criança fez ao seu desenvolvimento ou aprendizagem", "herdado_de": "C10" },
+      { "id": 4, "texto": "Não expõe outras crianças (sem nomes e sem comportamentos de colegas identificáveis)", "herdado_de": "C7" }
+    ]
+  }
+]
