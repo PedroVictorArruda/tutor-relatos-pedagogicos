@@ -123,7 +123,7 @@ A regra de atualização é simples e tem limites. Ela não considera esquecimen
 
 Nesta versão o tutor não guarda dados entre sessões (não há login nem histórico) e não gera casos nem rubricas por conta própria: o grupo os prepara e revisa. Ele também não é o sistema de registro da escola, com pasta por criança ou relatório automático.
 
-O principal risco é o modelo de linguagem aprovar um relato que a rubrica reprovaria, ou o contrário; exigir o trecho literal reduz esse risco, mas um trecho pode existir sem provar o critério. Há também o risco de a aluna colar no chat dados de uma criança real, que seguiriam para um serviço externo; por isso os casos são fictícios. \pend{a tela ainda não traz esse aviso: adicionar antes da demonstração, ou reescrever esta frase}
+O principal risco é o modelo de linguagem aprovar um relato que a rubrica reprovaria, ou o contrário; exigir o trecho literal reduz esse risco, mas um trecho pode existir sem provar o critério. Há também o risco de a aluna colar no chat dados de uma criança real, que seguiriam para um serviço externo; por isso os casos são fictícios e as instruções do repositório pedem que não se usem dados reais, aviso que ainda falta levar para a própria tela.
 
 O próximo passo é testar o tutor com estudantes de pedagogia, comparar a decisão do avaliador com a de professoras e ajustar a tabela de pontos a partir desses dados.
 
@@ -131,9 +131,9 @@ O próximo passo é testar o tutor com estudantes de pedagogia, comparar a decis
 
 \noindent\textbf{Demonstração:} \pend{URL por extenso do vídeo de até 8 minutos, aberta sem login}
 
-\noindent\textbf{Disponibilidade:} tutor: \pend{URL do tutor, ou instruções para rodar}; código: \url{https://github.com/PedroVictorArruda/tutor-relatos-pedagogicos} \pend{o repositório está privado; tornar público ou dar acesso ao professor, e conferir que não há chave de API no histórico}
+\noindent\textbf{Disponibilidade:} o tutor roda localmente, com instruções no README do repositório; código: \url{https://github.com/PedroVictorArruda/tutor-relatos-pedagogicos} \pend{o repositório está privado; tornar público ou dar acesso ao professor, e conferir que não há chave de API no histórico}
 
-\noindent\textbf{Declaração de uso de IA.} Os autores utilizaram o Claude Sonnet 5.5 (Anthropic), por meio do Claude Code, para gerar parte do código e dos testes do tutor, para criar os programas que geram a Figura~\ref{fig:grafo} e a Tabela~\ref{tab:cenarios}, para redigir uma primeira versão deste texto e para escrever rascunhos das rubricas, dos casos fictícios, dos relatos modelo e das questões do diagnóstico, que os autores revisaram e ajustaram. \pend{só mantenha ``revisaram e ajustaram'' depois de revisar de fato rubricas, casos, relatos modelo e questões; conferir também se houve outras ferramentas ou finalidades} Todo o conteúdo foi revisado pelos autores, que assumem integral responsabilidade pelo texto, pelo código e pelos resultados.
+\noindent\textbf{Declaração de uso de IA.} Os autores utilizaram o Claude Sonnet 5.5 (Anthropic), por meio do Claude Code, para gerar parte do código e dos testes do tutor, para criar os programas que geram a Figura~\ref{fig:grafo} e a Tabela~\ref{tab:cenarios}, para redigir uma primeira versão deste texto e para escrever rascunhos das rubricas, dos casos fictícios, dos relatos modelo e das questões do diagnóstico, que os autores revisaram e ajustaram, e para automatizar a gravação das telas do vídeo de demonstração. Todo o conteúdo foi revisado pelos autores, que assumem integral responsabilidade pelo texto, pelo código e pelos resultados.
 
 \bibliographystyle{abntex2-alf}
 \bibliography{referencias}
