@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C4-01",
+    "conceito": "C4",
+    "cenario": "Na hora do parque, Joãozinho puxou o carrinho da mão de Maria e saiu correndo. A professora chamou duas vezes.",
+    "pergunta": "Escreva o relato dessa situação sem rótulos sobre a criança.",
+    "dica_1": "DICA1-C4-01: troque a expressão que classifica pela ação observada.",
+    "dica_2": "DICA2-C4-01: em vez de 'Ana é mandona', escreva o que Ana disse e fez.",
+    "relato_modelo": "RELATO-MODELO-C4-01: Joãozinho puxou o carrinho da mão de Maria e correu."
+  },
+  {
+    "id": "C4-02",
+    "conceito": "C4",
+    "cenario": "Na roda de conversa, Lia ficou de braços cruzados e não respondeu quando foi chamada.",
+    "pergunta": "Escreva o relato dessa situação sem rótulos sobre a criança.",
+    "dica_1": "DICA1-C4-02: descreva o que Lia fez, sem dizer como ela é.",
+    "dica_2": "DICA2-C4-02: compare 'Davi é tímido' com 'Davi olhou para o chão e falou baixo'.",
+    "relato_modelo": "RELATO-MODELO-C4-02: Lia cruzou os braços e ficou em silêncio."
+  },
+  {
+    "id": "C4-03",
+    "conceito": "C4",
+    "cenario": "No lanche, Pedro derrubou o suco e riu.",
+    "pergunta": "Escreva o relato dessa situação sem rótulos sobre a criança.",
+    "dica_1": "DICA1-C4-03: evite dizer por que Pedro riu.",
+    "dica_2": "DICA2-C4-03: compare 'Rita fez de propósito' com 'Rita soltou o copo'.",
+    "relato_modelo": "RELATO-MODELO-C4-03: Pedro derrubou o suco e riu."
+  },
+  {
+    "id": "C9-01",
+    "conceito": "C9",
+    "cenario": "João empurrou Pedro na fila e Pedro gritou 'para!'. A professora separou os dois.",
+    "pergunta": "Registre o conflito entre as duas crianças.",
+    "dica_1": "DICA1-C9-01: registre falas e ações das duas crianças, sem tomar partido.",
+    "dica_2": "DICA2-C9-01: compare 'Bia provocou Leo' com 'Bia pegou o lápis de Leo; Leo disse não'.",
+    "relato_modelo": "RELATO-MODELO-C9-01: Antes, os dois brincavam. João empurrou Pedro."
+  }
+]

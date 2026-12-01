@@ -1,0 +1,19 @@
+[
+  {
+    "conceito": "C4",
+    "criterios": [
+      { "id": 1, "texto": "Não usa rótulo sobre a pessoa", "herdado_de": null },
+      { "id": 2, "texto": "Descreve a ação observável", "herdado_de": null },
+      { "id": 3, "texto": "Não atribui intenção", "herdado_de": null }
+    ]
+  },
+  {
+    "conceito": "C9",
+    "criterios": [
+      { "id": 1, "texto": "Não usa rótulo sobre nenhuma das crianças", "herdado_de": "C4" },
+      { "id": 2, "texto": "Registra falas e ações das duas crianças como aconteceram", "herdado_de": "C5" },
+      { "id": 3, "texto": "Informa o que aconteceu antes e depois do conflito", "herdado_de": null },
+      { "id": 4, "texto": "Não toma partido", "herdado_de": null }
+    ]
+  }
+]

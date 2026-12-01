@@ -124,7 +124,7 @@ tests/           testes do motor e do avaliador
 docs/            pré-projeto
 ```
 
-Comandos (ajustar quando o projeto existir): `npm run dev`, `npm test`, `npm run lint`.
+Comandos: `npm test`, `npm run lint`, `npm run typecheck`, `npm run servidor` (LLM de verdade, precisa do `.env`), `npm run servidor:simulado` (avaliador falso, sem chave, só para desenvolver a tela), `npm run web` (tela em http://localhost:5173, com proxy de `/api/` para a porta 3001; rodar junto com um dos servidores), `npm run build` (gera `dist/web`; depois disso `npm run servidor` e `npm run servidor:simulado` também servem a tela em http://localhost:3001, um comando só para a demonstração), `npm run validar-dados` (confere `data/*.json`), `npm run testar-llm` (teste manual do avaliador com a chave). Contrato da API para a tela: `docs/api.md`.
 
 ## Testes que precisam existir (motor, sem LLM)
 
@@ -150,6 +150,8 @@ O pré-projeto não cobre estes pontos; decidimos assim e os testes seguem estas
 - **Falha ou demora do LLM:** mensagem fixa no código, sem alterar a nota.
 - **Provedor de LLM:** API da Anthropic, com a chave do Pedro Victor em `ANTHROPIC_API_KEY`. O modelo vem da variável `LLM_MODEL`; padrão `claude-sonnet-5-5` na demonstração, com `claude-haiku-5-5` como opção mais barata. O provedor fica atrás de uma interface (`ClienteLLM`), então trocar custa pouco.
 - **Node:** desenvolvimento em Node 24, com `engines: >=20`.
+- **Servidor sem estado:** o navegador guarda `estado` (notas e casos feitos) e `sessao` (caso em andamento) e os devolve a cada chamada; o servidor valida tudo que recebe. A escolha do próximo caso é do código (o primeiro ainda não feito). Dicas e relato modelo só saem do servidor quando o motor autoriza. Se o código derruba um critério que o LLM deu como atendido, o feedback do LLM é trocado pelo texto do caso (`dica_1`/`dica_2`). Detalhes em `docs/api.md`.
+- **Avaliador simulado:** `ClienteSimuladoLocal` (`LLM_MODO=simulado`) existe só para desenvolver a tela e demonstrar offline. Não avalia de verdade; nunca usar nos testes com pessoas de fora.
 
 ## Decisões em aberto
 
