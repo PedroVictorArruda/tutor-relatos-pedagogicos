@@ -19,7 +19,8 @@
     "web": "vite --config vite.config.ts",
     "build": "vite build --config vite.config.ts",
     "cenarios": "node --import tsx scripts/cenarios.ts",
-    "figura-grafo": "node --import tsx scripts/figura-grafo.ts"
+    "figura-grafo": "node --import tsx scripts/figura-grafo.ts",
+    "build:vercel": "node --import tsx scripts/build-vercel.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -28,6 +29,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "esbuild": "0.28.2",
     "eslint": "^10.15.0",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
