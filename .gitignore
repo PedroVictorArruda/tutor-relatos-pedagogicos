@@ -20,3 +20,6 @@ docs/artigo/*.bbl
 docs/artigo/*.blg
 docs/artigo/*.out
 docs/artigo/*.toc
+
+# saída do build para a Vercel
+.vercel/

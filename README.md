@@ -34,6 +34,23 @@ avaliações não são reais).
 | `npm run testar-llm` | com a chave: confere se o relato modelo de cada caso passa na própria rubrica |
 | `npm run cenarios` | roda os três alunos simulados do artigo e gera a tabela |
 | `npm run figura-grafo` | gera a figura do grafo para o artigo |
+| `npm run build:vercel` | monta `.vercel/output` (tela + API como função serverless) para publicar na Vercel |
+
+## Publicar na Vercel
+
+O projeto fica ligado ao repositório: cada push na `main` publica de novo. O `vercel.json` roda
+`npm run build:vercel`, que gera a tela e empacota o servidor Express como uma função
+(`src/server/vercel.ts`), com `data/` ao lado.
+
+Variáveis de ambiente no projeto da Vercel (Settings → Environment Variables, ambiente Production):
+
+| Variável | Valor |
+|---|---|
+| `ANTHROPIC_API_KEY` | a chave (tipo *Sensitive*). Sem ela a API não sobe |
+| `LLM_MODEL` | `claude-haiku-5-5` (modelo da demonstração) |
+
+Depois de mudar uma variável é preciso publicar de novo (Redeploy). Defina um limite de gasto na
+conta da Anthropic: o endereço é público.
 
 ## Estrutura
 
